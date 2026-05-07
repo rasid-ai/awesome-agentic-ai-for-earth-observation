@@ -1,4 +1,4 @@
-# [![Awesome] Awesome Agentic AI for Earth Observation 🌍🤖
+# 🌍🤖 Awesome Agentic AI for Earth Observation  [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/geoaigroup/awesome-vision-language-models-for-earth-observation/)
 
 A curated list of research papers and repositories focused on agentic AI systems for Earth observation and remote sensing applications.
 
