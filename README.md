@@ -1,4 +1,4 @@
-# Awesome Agentic AI for Earth Observation 🌍🤖
+# [![Awesome] Awesome Agentic AI for Earth Observation 🌍🤖
 
 A curated list of research papers and repositories focused on agentic AI systems for Earth observation and remote sensing applications.
 
@@ -22,7 +22,7 @@ A curated list of research papers and repositories focused on agentic AI systems
 ## 📖 Survey Papers
 
 - **Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems** - [arXiv:2601.01891](https://arxiv.org/abs/2601.01891) (2026)
-- [arXiv:2604.24919](https://arxiv.org/html/2604.24919v1) (2026) *Note: This paper ID may need verification*
+- **Agentic AI for Remote Sensing: Technical Challenges and Research Directions** - [arXiv:2604.24919](https://arxiv.org/abs/2604.24919) (2026)
 
 ---
 
