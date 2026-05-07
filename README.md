@@ -4,20 +4,20 @@ A curated list of research papers and repositories focused on agentic AI systems
 
 ## 📚 References
 
-| Title | Repository | Paper | Year | Venue |
-|-------|-----------|-------|------|-------|
-| **Change-Agent** | [GitHub](https://github.com/Chen-Yang-Liu/Change-Agent) | [arXiv](https://arxiv.org/abs/2403.19646) | 2024 | arXiv |
-| **RS-ChatGPT** | [GitHub](https://github.com/HaonanGuo/Remote-Sensing-ChatGPT) | [arXiv](https://arxiv.org/abs/2401.09083) | 2024 | arXiv |
-| **RS-Agent** | [GitHub](https://github.com/intellisensing/rs-agent) | [arXiv](https://arxiv.org/abs/2406.07089) | 2024 | arXiv |
-| **ThinkGeo** ⭐ | [GitHub](https://github.com/mbzuai-oryx/ThinkGeo) | [arXiv](https://arxiv.org/abs/2505.23752) | 2025 | arXiv |
-| **UnivEarth** | - | [arXiv](https://arxiv.org/abs/2504.12110) | 2025 | arXiv |
-| **Earth-Agent** ⭐⭐ | [GitHub](https://github.com/opendatalab/Earth-Agent) | [arXiv](https://arxiv.org/abs/2509.23141) | 2025 | arXiv |
-| **GeoLLM-Squad** | - | [arXiv](https://arxiv.org/abs/2501.16254) | 2025 | arXiv |
-| **GeoFlow** | - | [arXiv](https://arxiv.org/abs/2508.04719) | 2025 | arXiv |
-| **Geo-OLM** | [GitHub](https://github.com/dstamoulis/geo-olms) | [arXiv](https://arxiv.org/abs/2504.04319) | 2025 | arXiv |
-| **OpenEarth-Agent** | - | [arXiv](https://arxiv.org/abs/2603.22148) | 2026 | arXiv |
-| **OpenEarth-Agent (2)** ⭐ | [GitHub](https://github.com/mbzuai-oryx/OpenEarthAgent) | [arXiv](https://arxiv.org/abs/2602.17665) | 2026 | arXiv |
-| **AWS Sample Geospatial Agent** | [GitHub](https://github.com/aws-samples/sample-geospatial-agent-on-aws) | - | - | - |
+| Title | Repository | Paper | Year | 
+|-------|-----------|-------|------|
+| **Change-Agent** | [GitHub](https://github.com/Chen-Yang-Liu/Change-Agent) | [arXiv](https://arxiv.org/abs/2403.19646) | 2024 |
+| **RS-ChatGPT** | [GitHub](https://github.com/HaonanGuo/Remote-Sensing-ChatGPT) | [arXiv](https://arxiv.org/abs/2401.09083) | 2024 | 
+| **RS-Agent** | [GitHub](https://github.com/intellisensing/rs-agent) | [arXiv](https://arxiv.org/abs/2406.07089) | 2024 |
+| **ThinkGeo** ⭐ | [GitHub](https://github.com/mbzuai-oryx/ThinkGeo) | [arXiv](https://arxiv.org/abs/2505.23752) | 2025 |
+| **UnivEarth** | - | [arXiv](https://arxiv.org/abs/2504.12110) | 2025 |
+| **Earth-Agent** ⭐⭐ | [GitHub](https://github.com/opendatalab/Earth-Agent) | [arXiv](https://arxiv.org/abs/2509.23141) | 2025 | 
+| **GeoLLM-Squad** | - | [arXiv](https://arxiv.org/abs/2501.16254) | 2025 | 
+| **GeoFlow** | - | [arXiv](https://arxiv.org/abs/2508.04719) | 2025 | 
+| **Geo-OLM** | [GitHub](https://github.com/dstamoulis/geo-olms) | [arXiv](https://arxiv.org/abs/2504.04319) | 2025 | 
+| **OpenEarth-Agent** | - | [arXiv](https://arxiv.org/abs/2603.22148) | 2026 | 
+| **OpenEarth-Agent (2)** ⭐ | [GitHub](https://github.com/mbzuai-oryx/OpenEarthAgent) | [arXiv](https://arxiv.org/abs/2602.17665) | 2026 | 
+| **AWS Sample Geospatial Agent** | [GitHub](https://github.com/aws-samples/sample-geospatial-agent-on-aws) | - | - |
 
 ## 📖 Survey Papers
 
