@@ -84,9 +84,6 @@ A growing number of commercial and research platforms are exploring agentic AI f
 
 Contributions are welcome! Please feel free to submit a Pull Request to add new papers, repositories, or corrections.
 
-## 📝 License
-
-This list is available under the Creative Commons Attribution 4.0 International License.
 
 ## ⭐ Star History
 
