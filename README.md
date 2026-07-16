@@ -12,7 +12,7 @@ A curated list of research papers and repositories focused on agentic AI systems
 
 | Title | Repository | Paper | Year | 
 |-------|-----------|-------|------|
-| **OpenEarth-Agent (2)** | [GitHub](https://github.com/mbzuai-oryx/OpenEarthAgent) | [arXiv](https://arxiv.org/abs/2602.17665) | 2026 | 
+| **OpenEarthAgent** | [GitHub](https://github.com/mbzuai-oryx/OpenEarthAgent) | [arXiv](https://arxiv.org/abs/2602.17665) | 2026 | 
 | **OpenEarth-Agent** | - | [arXiv](https://arxiv.org/abs/2603.22148) | 2026 |
 | **RemoteAgent** | [GitHub](https://github.com/1e12Leon/RemoteAgent) | [arXiv](https://arxiv.org/abs/2604.07765) | 2026 |
 | **Spatial-Agent** | - | [arXiv](https://arxiv.org/abs/2601.16965) | 2026 |
