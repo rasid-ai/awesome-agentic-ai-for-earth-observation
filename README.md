@@ -77,6 +77,7 @@ A growing number of commercial and research platforms are exploring agentic AI f
 | [Skylite Labs](https://www.skylitelabs.com/) | Natural language geospatial intelligence platform targeting defense applications. |
 | [TrasparenC](https://transparenc.earth/) | Geospatial agent for biodiversity monitoring and nature-based compliance reporting. |
 | [Xmap](https://www.xmap.ai/) | Spatial data agent for real estate analysis and location-based market intelligence. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
